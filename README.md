@@ -1,5 +1,4 @@
-# ProgWeb_TP_Exam
-Tous les TP réunis dans un seul Repo qui va être celui montrr lors de l'orale fin Janvier.
+# Tous les TP réunis pour l'orale fin Janvier.
 
 # Méthode : comment attaquer un TP / un projet JS
 
